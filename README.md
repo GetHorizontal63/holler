@@ -6,7 +6,7 @@
 
 <p align="center"><b>Your music, on Windows and Android.</b></p>
 
-<p align="center"><img src="img/hero.jpg" alt="Holler for Windows playing Chris Stapleton's Traveller, beside a phone showing the same song"></p>
+<p align="center"><img src="img/hero.jpg" alt="Holler for Windows playing an album, beside a phone showing the same song full screen"></p>
 
 Holler is the music app for **[Seneca](https://github.com/GetHorizontal63/seneca)**, a media server you run at home. Enter your server's address, sign in, and your music is there: albums, artists, playlists and liked songs, laid out like the big streaming apps but playing your own files. Your playlists and likes are kept on the server, and the music can move between your phone, your PC, the TV and the browser.
 
@@ -34,7 +34,7 @@ Holler is the music app for **[Seneca](https://github.com/GetHorizontal63/seneca
 | [The player bar](#player-bar) | Every button along the bottom |
 | [Using Holler](#using-holler) | Albums, artists, playlists, the queue, other devices, importing |
 | [On your phone](#phone) | The same, sized for a phone |
-| [Colours](#colours) | Holler's four colour schemes |
+| [Colours](#colours) | They follow the music |
 | [Updating](#updating) · [Something wrong?](#something-wrong) | |
 | [For server managers](#for-server-managers) · [For developers](#for-developers) | |
 
@@ -47,7 +47,7 @@ Holler is the music app for **[Seneca](https://github.com/GetHorizontal63/seneca
 You need a Seneca server on your network and its address, which looks like **`http://192.168.1.50:8430`**. If you run the server yourself, see [Seneca's quick start](https://github.com/GetHorizontal63/seneca#quick-start); otherwise ask whoever does.
 
 > [!TIP]
-> Nothing to install to try it: open that address in any web browser and choose **Music**. It's the same player.
+> Nothing to install to try it: open that address in any web browser and choose **Music**. It's the same player. No server yet? **[Try it in the demo](https://gethorizontal63.github.io/tamarack_demo/app/#/library/4)**.
 
 | Windows | Android |
 |---|---|
@@ -82,7 +82,7 @@ To use another server later: **Settings → Server → Change server** (on Windo
 | 2 | **+** | Start a new playlist. |
 | 3 | **Import** | Bring playlists over from Spotify, or (administrators) download music from a link. |
 | 4 | **Your list** | Liked Songs, your playlists, and the albums and artists you've saved. Drag songs onto a playlist here to add them. |
-| 5 | **Back, forward and Home** | Home has your quick picks, recently played, playlists, new releases and artists. |
+| 5 | **Back and forward** | The house beside them is Home, which has your quick picks, recently played, playlists, new releases and artists. |
 | 6 | **Search** | Songs, albums and artists, as you type. |
 | 7 | **Now playing** | The song, its album, and *About the artist*. The button at the bottom right switches between this and the queue. |
 
@@ -96,14 +96,15 @@ The window has no title bar: drag the header to move it. The buttons at the top 
 
 | # | | |
 |:-:|---|---|
-| 1 | **The song** | Click the cover to open its album; the name or artist to go to them. |
+| 1 | **The song** | Click the cover for the [full-screen player](#full-screen); the name or artist to go to them. |
 | 2 | **Like** | Adds it to **Liked Songs**. |
 | 3 | **Shuffle · Previous · Play/Pause · Next · Repeat** | Repeat goes off → all → one. |
 | 4 | **Position** | Drag to jump. |
 | 5 | **Now playing** | The panel on the right (7 above). |
 | 6 | **Queue** | What's playing next. Click a song to jump to it; **×** takes one out. |
-| 7 | **Play on another device** | Move the music to your phone, PC, TV or a browser ([below](#devices)). |
-| 8 | **Volume** | Click the speaker to mute. |
+| 7 | **Full screen** | The cover, the waveform and the lyrics ([below](#full-screen)). |
+| 8 | **Play on another device** | Move the music to your phone, PC, TV or a browser ([below](#devices)). |
+| 9 | **Volume** | Click the speaker to mute. |
 
 The music keeps playing while you browse anywhere. Songs follow one another with no gap, and formats your device can't decode are converted by the server as they play.
 
@@ -127,13 +128,21 @@ The music keeps playing while you browse anywhere. Songs follow one another with
 - **Start one** with **+** next to *Your Library*.
 - **Add songs:** right-click (long-press on a phone) a song, album or artist → **Add to playlist**, or drag songs onto a playlist in the sidebar.
 - **Inside a playlist:** drag songs to change the order; right-click to take one out; click the name or cover to rename it.
-- Playlists are yours alone: other people on the server don't see them.
+- **Share** decides who sees it: only you (to begin with), people you choose, or everyone on the server. Only you can change its songs.
 
 ### The queue
 
 <img src="img/desktop-queue.jpg" width="720" alt="The queue panel on the right">
 
 **Queue** (6 on the player bar) shows what's playing now and next. Click a song to jump to it; the **×** takes one out. Right-click any song, album or playlist → **Add to queue** to slip it in after the current song.
+
+<a id="full-screen"></a>
+
+### Full screen and lyrics
+
+<img src="img/desktop-full-screen.jpg" alt="The full-screen player: the cover, the controls, and the song's waveform along the bottom">
+
+Click the cover on the player bar. Click anywhere on the waveform to jump there; the microphone shows the **lyrics**, line by line in time with the song when they're known. The arrow at the top right closes it.
 
 <a id="devices"></a>
 
@@ -174,12 +183,14 @@ When nothing is playing here, Holler shows what your other device is playing, wi
 |:-:|---|---|
 | 1 | **Search** | What do you want to play? The button beside it opens your library. |
 | 2 | **Filters** | All, Playlists, Albums or Artists. |
-| 3 | **Tabs** | Home, Search, Your Library and Settings. |
+| 3 | **Tabs** | Home, Search, Your Library, Downloads and Settings. |
 
 The mini player sits above the tabs while music plays: tap the cover for **Now playing**, the speaker for other devices, the heart to like it. **Back** (button or gesture) closes what's open, then goes back a screen.
 
-> [!NOTE]
-> Holler on Android doesn't have lock-screen or notification controls yet, and Android may stop the music once Holler has been in the background for a while. For long listening keep it open, or use the Windows app or a browser.
+- **With the screen off:** the music carries on, with its controls on the lock screen and in the notification shade.
+- **Downloads:** the download button on an album or playlist keeps it on the phone for when there's no connection. It's cleared away after 30 days unless you keep it, with reminders first.
+- **In the car:** Holler works with Android Auto. **Settings → Android Auto** has the steps to switch it on once.
+- **Home screen widgets:** what's playing, and your playlists.
 
 ---
 
@@ -187,9 +198,9 @@ The mini player sits above the tabs while music plays: tap the cover for **Now p
 
 ## Colours
 
-<img src="img/themes.jpg" alt="Holler in its four colour schemes: Greenbrier, Redbud, Coal and Ember, and New River">
+<img src="img/themes.jpg" alt="Holler playing four albums, each in the colours of its cover">
 
-**Settings → Appearance** has Holler's own four schemes, each with its own backgrounds: **Greenbrier** (green on near-black), **Redbud** (pink-red on black or white), **Coal & Ember** (red on deepest black) and **New River** (blue to violet on navy), as well as Seneca's three palettes, in dark, light or match-the-system. It's saved per device.
+Holler takes its colours from the cover of what's playing, and goes back to its own blue when nothing is.
 
 ---
 
@@ -238,7 +249,7 @@ The server may have no music library yet, its first scan may not have finished, 
 
 ### 4. The music stops when the phone is locked
 
-Android stopped Holler in the background (see the note under [On your phone](#phone)). Open Holler and press play.
+Some phones close apps in the background to save power. In Android's **Settings → Apps → Holler → Battery**, choose **Unrestricted**.
 
 ### 5. My other device isn't in the speaker list
 
