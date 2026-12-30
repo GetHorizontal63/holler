@@ -13,6 +13,7 @@ Holler is the music app for **[Seneca](https://github.com/GetHorizontal63/seneca
 <p align="center">
   <a href="https://github.com/GetHorizontal63/holler/releases/latest/download/Holler-Setup.exe"><b>⬇ Windows</b></a> ·
   <a href="https://github.com/GetHorizontal63/holler/releases/latest/download/Holler.apk"><b>⬇ Android</b></a> ·
+  <a href="https://gethorizontal63.github.io/tamarack_demo/app/#/library/4"><b>▶ Try the demo</b></a> ·
   <a href="https://github.com/GetHorizontal63/holler/releases">All releases</a> ·
   <a href="https://github.com/GetHorizontal63/seneca">Seneca (the server)</a>
 </p>
@@ -21,6 +22,7 @@ Holler is the music app for **[Seneca](https://github.com/GetHorizontal63/seneca
 |---|---|
 | Latest version | see **[Releases](https://github.com/GetHorizontal63/holler/releases/latest)**; the links above always get the newest |
 | Needs | a Seneca server on your network, and Windows 10 or 11 (64-bit) or Android 7.0 or newer |
+| Try it first | **[gethorizontal63.github.io/tamarack_demo](https://gethorizontal63.github.io/tamarack_demo/)**: Tamarack's demo, with Holler's player under **Music**, no server needed |
 | Films and TV | Holler is music only. For films, shows and Live TV, use **[Tamarack](https://github.com/GetHorizontal63/tamarack)**. On a Roku, Holler is inside Tamarack. |
 
 ---
